@@ -1,4 +1,4 @@
-### 1. Authentication (0.5 Days)
+## 1. Authentication (0.5 Days)
 * User will be directed to login modal when creating/joining events
 * User can sign in, make a new account, or use a demo login account
 * User must be signed in to create/join an event or post on an event
