@@ -1,22 +1,27 @@
-## `Users`
-
-
-## `Session`
-
-
-## `Connections`
-
-## `Events`
-
-
-## `Explore`
-
-
-## `Parks`
-
-## `Teams`
-
-
-## `Posts`
-
-
+* `Root`
+  * `App`
+    * `Header`
+    * `Explore`
+      * `SearchBar`
+      * `EventsIndex`
+        * `EventIndexItem`
+      * `Map`
+    * `UserProfile`
+      * `UserDetail`
+      * `ClubsIndex`
+        * `ClubsIndexItem`
+      * `UpcomingEventsIndex`
+        * `UpcomingEventsIndexItem`
+      * `PastEventsIndex`
+        * `PastEventsIndexItem`
+    * `EventShow`
+      * `EventDetail`
+      * `TeamIndex`
+        * `TeamIndexItem`
+          * `PlayerIndex`
+            * `PlayerIndexItem`
+    * `ClubsIndex` 
+      * `ClubsIndexItem`
+    * `ClubShow`
+    * `HostEventModal`
+    * `EditEventModal`
