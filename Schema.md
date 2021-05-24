@@ -1,4 +1,4 @@
-# NoSQL Database Schema
+# MongoDB Schema
 
 ## `users`
 |   document_key  | data_type |  details |
