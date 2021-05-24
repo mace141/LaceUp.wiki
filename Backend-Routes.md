@@ -24,7 +24,7 @@ N/A
 * `GET /parks` - show all parks
 * `GET /parks/:park_id` - show specific park by id
 
-## Teams
+## `Teams`
 * `GET /teams` - show all teams, may not be necessary
 * `GET /teams/:team_id` - show specific team by id.
 * `POST /teams` - create new team
