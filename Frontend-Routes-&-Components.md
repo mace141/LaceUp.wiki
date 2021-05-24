@@ -34,7 +34,7 @@
 
 NavBar is rendered on every page with React-Router Switch below filtering main content for site content.
 
-# Either: 
+# Logged in/out: 
  * `/`
     * `NavBar`
     * `Website search`
