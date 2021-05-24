@@ -91,6 +91,11 @@ Largely similar to user show page in terms of styling. Club page fetches data fr
 ClubSearch component fetches list of clubs and filters an array based on search queries. In render, filtered array is looped through and relevant club information passed down to `ClubIndexItem` component
 
 
+# Modals
+ * User auth
+
+
+
 
         
 
