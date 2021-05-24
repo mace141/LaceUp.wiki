@@ -57,3 +57,12 @@
 |   event_id   |  integer  | required, foreign key |
 |  created_at  |  datetime |        required       |
 |  updated_at  |  datetime |        required       |
+
+## `connections`
+| document_key | data_type |          details         |
+|:------------:|:---------:|:------------------------:|
+| connector_id |   string  |   required, foreign key  |
+| connected_id |   string  |   required, foreign key  |
+|   accepted   |  boolean  | required, default: false |
+|  created_at  |  datetime |         required         |
+|  updated_at  |  datetime |         required         |
