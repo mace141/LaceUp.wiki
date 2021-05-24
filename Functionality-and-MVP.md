@@ -1,4 +1,3 @@
-# Functionality and MVPs
 ### 1. Authentication (0.5 days)
 * User will be directed to login modal when creating/joining events
 * User can sign in, make a new account, or use a demo login account
