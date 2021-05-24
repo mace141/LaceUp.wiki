@@ -1,7 +1,7 @@
 <backend routes placeholder>
 
 ## `Users`
-* `POST /register` - create account
+* `POST /users` - create account
 * `PATCH /users/:userId` - update account info
 * `GET /users/:userId` - show user page
 
