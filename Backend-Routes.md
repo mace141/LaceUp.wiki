@@ -13,7 +13,7 @@
 N/A
 
 ## `Events`
-* `GET /events || GET /explore` - show all events
+* `GET /events` || `GET /explore` - show all events
 * `GET /events/:event_id` - show specific event by id.
 * `POST /events` - create new event
 * `PATCH /events/:event_id` - update existing event
