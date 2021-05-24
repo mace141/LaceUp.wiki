@@ -7,20 +7,20 @@
 * `DELETE /users/:user_id` - delete existing user
 
 ## `Session`
-* `POST /users` - login functionality
+* `POST /login` - login functionality
 
 ## `Connections`
 N/A
 
 ## `Events`
-* `GET /events` - show all events
+* `GET /events || GET /explore` - show all events
 * `GET /events/:event_id` - show specific event by id.
 * `POST /events` - create new event
 * `PATCH /events/:event_id` - update existing event
 * `DELETE /events/:event_id`- delete existing event
 
 ## `Explore`
-* `GET /events` - see above
+* `GET /explore` - see above
 
 ## `Parks`
 * `GET /parks` - show all parks
