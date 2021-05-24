@@ -1,6 +1,11 @@
 <backend routes placeholder>
 
-## Users
+## `Users`
+`POST /register` - create account
+`PATCH /users/:userId` - update account info
+
+## `Session`
+POST `/login` - login functionality
 
 ## Connections
 
