@@ -7,7 +7,7 @@
 * `DELETE /users/:user_id` - delete existing user
 
 ## `Session`
-* POST `/users` - login functionality
+* `POST /users` - login functionality
 
 ## `Connections`
 N/A
@@ -20,11 +20,11 @@ N/A
 * `DELETE /events/:event_id`- delete existing event
 
 ## `Explore`
-* GET `/events` - see above
+* `GET /events` - see above
 
 ## `Parks`
-* GET `/parks` - show all parks
-* GET `/parks/:park_id` - show specific park by id
+* `GET /parks` - show all parks
+* `GET /parks/:park_id` - show specific park by id
 
 ## Teams
 * `GET /teams` - show all teams, may not be necessary
@@ -33,7 +33,7 @@ N/A
 * `PATCH /teams/:team_id` - update existing team
 * `DELETE /teams/:team_id`- delete existing team
 
-## Posts
+## `Posts`
 * `GET /posts` - show all posts (for a specific event/team)
 * `GET /posts/:post)ud` - show specific post by id, may not be necessary
 * `POST /posts` - create new post (within specific event, etc.)
