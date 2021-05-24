@@ -26,3 +26,34 @@
 |  created_at  |  datetime | required |
 |  updated_at  |  datetime | required |
 
+## `parks`
+|   document_key   | data_type |   details   |
+|:----------------:|:---------:|:-----------:|
+|      address     |   string  | required    |
+|       name       |   string  |   required  |
+|      zipcode     |  integer  |   required  |
+|      borough     |   string  |   required  |
+|        lat       |           |   required  |
+|        lng       |           |   required  |
+| available_sports |   array   | sport names |
+|    created_at    |  datetime |   required  |
+|    updated_at    |  datetime |   required  |
+
+## `teams`
+| document_key | data_type |        details        |
+|:------------:|:---------:|:---------------------:|
+|   team_name  |   string  |                       |
+|  num_players |  integer  |        required       |
+|    players   |   array   |       player IDs      |
+|   event_id   |  integer  | required, foreign key |
+|  created_at  |  datetime |        required       |
+|  updated_at  |  datetime |        required       |
+
+## `posts`
+| document_key | data_type |        details        |
+|:------------:|:---------:|:---------------------:|
+|    user_id   |  integer  | required, foreign key |
+|     body     |    text   |        required       |
+|   event_id   |  integer  | required, foreign key |
+|  created_at  |  datetime |        required       |
+|  updated_at  |  datetime |        required       |
