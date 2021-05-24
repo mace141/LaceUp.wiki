@@ -1,24 +1,37 @@
 <backend routes placeholder>
 
 ## `Users`
+* `GET /users/:user_id` - show user page
 * `POST /users` - create account
-* `PATCH /users/:userId` - update account info
-* `GET /users/:userId` - show user page
+* `PATCH /users/:user_id` - update account info
+* `DELETE /users/:user_id` - delete existing user
 
 ## `Session`
 * POST `/users` - login functionality
 
-## Connections
+## `Connections`
+N/A
 
-## Events
-* POST `/events/` - create new event
-* PATCH `/events/:eventId` - update existing event
-* DELETE `/events/:eventId`- delete existing event
-* 
-## Explore
+## `Events`
+* GET `/events` - show all events
+* GET `/events/:event_id` - show specific event by id.
+* POST `/events` - create new event
+* PATCH `/events/:event_id` - update existing event
+* DELETE `/events/:event_id`- delete existing event
 
-## Parks
+## `Explore`
+* GET `/events` - see above
+
+## `Parks`
+* GET `/parks` - show all parks
+* GET `/parks/:park_id` - show specific park by id
 
 ## Teams
+* GET `/teams` - show all teams, may not be necessary
+* GET `/teams/:team_id` - show specific team by id.
+* POST `/teams` - create new team
+* PATCH `/teams/:team_id` - update existing team
+* DELETE `/teams/:team_id`- delete existing team
 
 ## Posts
+
