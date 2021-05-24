@@ -13,11 +13,11 @@
 N/A
 
 ## `Events`
-* GET `/events` - show all events
-* GET `/events/:event_id` - show specific event by id.
-* POST `/events` - create new event
-* PATCH `/events/:event_id` - update existing event
-* DELETE `/events/:event_id`- delete existing event
+* `GET /events` - show all events
+* `GET /events/:event_id` - show specific event by id.
+* `POST /events` - create new event
+* `PATCH /events/:event_id` - update existing event
+* `DELETE /events/:event_id`- delete existing event
 
 ## `Explore`
 * GET `/events` - see above
@@ -27,11 +27,17 @@ N/A
 * GET `/parks/:park_id` - show specific park by id
 
 ## Teams
-* GET `/teams` - show all teams, may not be necessary
-* GET `/teams/:team_id` - show specific team by id.
-* POST `/teams` - create new team
-* PATCH `/teams/:team_id` - update existing team
-* DELETE `/teams/:team_id`- delete existing team
+* `GET /teams` - show all teams, may not be necessary
+* `GET /teams/:team_id` - show specific team by id.
+* `POST /teams` - create new team
+* `PATCH /teams/:team_id` - update existing team
+* `DELETE /teams/:team_id`- delete existing team
 
 ## Posts
+* `GET /posts` - show all posts (for a specific event/team)
+* `GET /posts/:post)ud` - show specific post by id, may not be necessary
+* `POST /posts` - create new post (within specific event, etc.)
+* `PATCH /posts/:post_id` - update existing post
+* `DELETE /teams/:post_id`- delete existing post
+
 
