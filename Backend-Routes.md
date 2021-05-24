@@ -1,5 +1,3 @@
-<backend routes placeholder>
-
 ## `Users`
 * `GET /users/:user_id` - show user page
 * `POST /users` - create account
